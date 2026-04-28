@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: dssp-test-sharedsonarqube-28
+  description: Node app that displays time - named dssp-test-sharedsonarqube-28
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/dssp-test-sharedsonarqube-28
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/dssp-test-sharedsonarqube-28/main
+    argocd/app-name: dssp-test-sharedsonarqube-28
+    backstage.io/kubernetes-id: dssp-test-sharedsonarqube-28
+    backstage.io/kubernetes-namespace: default
+    sonarqube.org/project-key: dssp-test-sharedsonarqube-28
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
